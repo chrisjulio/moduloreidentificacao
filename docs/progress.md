@@ -23,7 +23,7 @@
 
 ## Estado atual
 
-**Data da última atualização:** 2026-06-27
+**Data da última atualização:** 2026-08-18
 
 **Semana corrente:** S10 — **concluída**: relatório técnico (#174, fechada em
 2026-06-10) e artigo (#175, fechada em 2026-06-10 via PR #197/W2f — MERGED).
@@ -45,6 +45,21 @@ comparativo `comparison_fb_enron` regenerado em pymetis (canônica + `eng-`) e
 de D4/D6 — concluída em 2026-06-27 (branch `viz/comparison-fb-enron-pymetis`).
 
 **Último passo concluído:**
+- **Registro do aceite do artigo na KDMiLe 2026 (2026-08-18). ✅ (issue
+  [#239](https://github.com/chrisjulio/moduloreidentificacao/issues/239)).**
+  O artigo (produzido na S10-W, #175) foi **aceito na KDMiLe 2026** com
+  recomendações **Accept (5) + 2× Weak accept (4)**. A #239 registra: os três
+  pareceres verbatim no corpo; as notas por critério em comentários (quadro
+  consolidado no último); o checklist do camera-ready — **obrigatório** pedido
+  pelo Review 1: remover claims "prove"/"demonstrate" (abstract + §1) e
+  corrigir a citação duplicada "He et al. [He et al. 2009]" (≥2×); sugestões:
+  novidade = pipeline de quantificação explicitada upfront, mais destaque ao
+  d-sweep, cautela k∈{10,20} FB, explicação da não-monotonicidade, parágrafo
+  de mitigação. Ponto fraco convergente dos três: **Originality (4/3/3)** —
+  contribuição lida como sistematização/quantificação, não fenômeno novo
+  (alinhado ao reposicionamento D1). Vários apontamentos já haviam sido
+  antecipados nas rodadas D1–D8. **Nenhuma edição de texto feita** — as
+  edições do camera-ready aguardam deliberação do autor com os orientadores.
 - **Correção da §4.1 de `results_enron_dsweep.md` — replicação parcial do
   d-sweep (2026-06-27). ✅ (docs, PR #236 `docs/enron-dsweep-s41-partial-replication`).**
   A prosa da §4.1 contradizia a própria tabela da §2 do arquivo: afirmava que
@@ -387,6 +402,10 @@ de D4/D6 — concluída em 2026-06-27 (branch `viz/comparison-fb-enron-pymetis`)
   de citá-lo. Ver entrada de sessão 2026-06-11 no Histórico.
 
 **Próximo passo planejado:**
+- **Camera-ready KDMiLe 2026 (#239):** escopo das edições a definir pelo autor
+  **com os orientadores** — não iniciar alterações no texto sem essa
+  deliberação. As duas correções obrigatórias do Review 1 (claims fortes e
+  citação duplicada) estão no checklist da #239.
 - **Merge do PR da atualização documental pós-S10-W** (README + CLAUDE.md +
   progress.md + saneamento de terminologia) — revisão humana; Claude Code
   não faz merge. Escopo do saneamento validado pelo autor (2026-06-10):
@@ -473,6 +492,25 @@ adicione uma entrada no Histórico abaixo seguindo o modelo:
 ---
 
 ## Histórico de sessões
+
+### 2026-08-18 — Aceite na KDMiLe 2026 registrado (issue #239)
+
+- **Concluído:** Criada a issue
+  [#239](https://github.com/chrisjulio/moduloreidentificacao/issues/239)
+  registrando o **aceite do artigo na KDMiLe 2026** (Accept 5 + 2× Weak
+  accept 4): pareceres dos três revisores verbatim no corpo, notas por
+  critério em três comentários (com quadro consolidado), checklist do
+  camera-ready (obrigatórios do Review 1: remover "prove"/"demonstrate";
+  corrigir "He et al. [He et al. 2009]") e itens registrados como trabalho
+  futuro (múltiplas ego-redes, 2º baseline, métricas de utilidade
+  adicionais). Esta sessão também atualizou o `progress.md` (este registro).
+  Sem alteração de código, dados ou texto acadêmico.
+- **Próximo:** deliberação do autor com os orientadores sobre o escopo das
+  edições do camera-ready; só então abrir a rodada de edição (nos moldes
+  D1–D8).
+- **Bloqueios:** Nenhum novo (PR #207 segue aguardando merge humano).
+- **Decisões pendentes:** escopo do camera-ready (autor + orientadores);
+  prazo do camera-ready a confirmar na notificação da KDMiLe.
 
 ### 2026-06-27 — D8: painel comparativo em pymetis + migração do results_enron.md
 
