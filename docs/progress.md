@@ -23,7 +23,7 @@
 
 ## Estado atual
 
-**Data da última atualização:** 2026-08-18
+**Data da última atualização:** 2026-08-20
 
 **Semana corrente:** S10 — **concluída**: relatório técnico (#174, fechada em
 2026-06-10) e artigo (#175, fechada em 2026-06-10 via PR #197/W2f — MERGED).
@@ -45,6 +45,19 @@ comparativo `comparison_fb_enron` regenerado em pymetis (canônica + `eng-`) e
 de D4/D6 — concluída em 2026-06-27 (branch `viz/comparison-fb-enron-pymetis`).
 
 **Último passo concluído:**
+- **Orientações dos dois professores sobre o camera-ready registradas na #239
+  (2026-08-20). ✅ (comentários na issue).** Deliberação concluída — escopo do
+  camera-ready definido: **correções só na superfície**, sem ampliar escopo
+  nem mudar conteúdo substancialmente (o paper já está aceito; revisões são
+  sugestões). **Prof. André:** corrigir apenas coisas pequenas; Review 1
+  atender (substituir palavras fortes — "provou", "demonstrou" etc.);
+  Review 2 não alterar (profundo demais); Review 3 olhar com calma.
+  **Prof. Sidgley (convergente):** Review 1 tranquilo (remover afirmações
+  exageradas); Review 2 — evidenciar parâmetros nas discussões e atenuar
+  afirmações (ajustes de superfície), **sem** incluir mais redes; Review 3 na
+  mesma linha (sem tempo para alguns pontos). **Proposta em aberto
+  (Sidgley):** encaminhar as extensões (mais redes, comparações, métricas)
+  como projeto de **IC**. Nenhuma edição de texto feita nesta etapa.
 - **Registro do aceite do artigo na KDMiLe 2026 (2026-08-18). ✅ (issue
   [#239](https://github.com/chrisjulio/moduloreidentificacao/issues/239)).**
   O artigo (produzido na S10-W, #175) foi **aceito na KDMiLe 2026** com
@@ -402,10 +415,13 @@ de D4/D6 — concluída em 2026-06-27 (branch `viz/comparison-fb-enron-pymetis`)
   de citá-lo. Ver entrada de sessão 2026-06-11 no Histórico.
 
 **Próximo passo planejado:**
-- **Camera-ready KDMiLe 2026 (#239):** escopo das edições a definir pelo autor
-  **com os orientadores** — não iniciar alterações no texto sem essa
-  deliberação. As duas correções obrigatórias do Review 1 (claims fortes e
-  citação duplicada) estão no checklist da #239.
+- **Camera-ready KDMiLe 2026 (#239) — escopo deliberado (2026-08-20):**
+  correções **só na superfície**. Núcleo: atender o Review 1 (substituir
+  claims fortes + corrigir a citação duplicada "He et al. [He et al. 2009]");
+  do Review 2, apenas atenuar afirmações e evidenciar parâmetros nas
+  discussões, se couber como ajuste superficial; do Review 3, depende da
+  **leitura calma pelo autor** (pendente). Rodada de edição a abrir nos
+  moldes D1–D8 quando o autor sinalizar.
 - **Merge do PR da atualização documental pós-S10-W** (README + CLAUDE.md +
   progress.md + saneamento de terminologia) — revisão humana; Claude Code
   não faz merge. Escopo do saneamento validado pelo autor (2026-06-10):
@@ -492,6 +508,25 @@ adicione uma entrada no Histórico abaixo seguindo o modelo:
 ---
 
 ## Histórico de sessões
+
+### 2026-08-20 — Orientações do camera-ready registradas (André + Sidgley)
+
+- **Concluído:** Registradas na #239, em dois comentários, as orientações dos
+  professores sobre o camera-ready. **André:** revisões são só sugestões;
+  corrigir apenas coisas pequenas; Review 1 atender (palavras fortes);
+  Review 2 não alterar (profundo demais); Review 3 olhar com calma.
+  **Sidgley:** convergente — Review 1 tranquilo; Review 2 evidenciar
+  parâmetros e atenuar afirmações, sem incluir mais redes (extensões podem
+  virar projeto de **IC** — proposta em aberto); Review 3 na mesma linha.
+  `progress.md` atualizado com a deliberação (este registro, mesma branch/PR
+  #240 do registro do aceite). Sem edição de texto acadêmico.
+- **Próximo:** leitura calma do Review 3 pelo autor → definir itens
+  superficiais que entram → abrir a rodada de edição do camera-ready
+  (moldes D1–D8).
+- **Bloqueios:** Nenhum novo (PRs #207 e #240 aguardando merge humano).
+- **Decisões pendentes:** itens do Review 3 que entram no camera-ready
+  (leitura do autor); proposta de projeto de IC para as extensões (Sidgley);
+  prazo do camera-ready a confirmar.
 
 ### 2026-08-18 — Aceite na KDMiLe 2026 registrado (issue #239)
 
