@@ -24,8 +24,6 @@
 > na §12 (referências) e na rastreabilidade em `docs/`; o texto vive em
 > `academic/`.
 > **Processamento experimental congelado:** nenhuma execução em aberto.
-> Frentes não executadas (entropia não uniforme, otimização do subgrafo em escala,
-> Nettleton & Salas) permanecem registradas como **trabalho futuro**.
 > Repositório em condições de entrega acadêmica.
 > Última revisão: 26/06/2026.
 
@@ -272,9 +270,7 @@ entropia" preservado como sua leitura adversarial em `src/attacks/entropy.py`
 ciclo encerrado pelas PRs #149, #150 e #151. Issue
 [#30](https://github.com/chrisjulio/moduloreidentificacao/issues/30) **fechada**.
 
-Com isso, o escopo **Desejável** está integralmente concluído. O escopo Aspiracional
-([Nettleton & Salas, 2016](https://doi.org/10.1016/j.eswa.2016.02.004)) não é
-perseguido — ver [Seção 6 — Entregáveis](#6-entregáveis).
+Com isso, o escopo **Desejável** está integralmente concluído.
 
 **S10 — consolidação documental e produção acadêmica: CONCLUÍDO em 10/06/2026.**
 Fase final, executada com o processamento experimental **congelado** (somente
@@ -893,21 +889,19 @@ aprovação de Comitê de Ética em Pesquisa nos termos da Resolução CNS 510/2
 
 [13] [NARAYANAN, A.; SHMATIKOV, V.](https://doi.org/10.1109/SP.2009.22) De-anonymizing social networks. In: *2009 30th IEEE Symposium on Security and Privacy (S&P 2009)*. [S. l.]: IEEE, 2009. p. 173–187.
 
-[14] [NETTLETON, D. F.; SALAS, J.](https://doi.org/10.1016/j.eswa.2016.02.004) A data driven anonymization system for information rich online social network graphs. *Expert Systems with Applications*, v. 55, p. 87–105, 2016.
+[14] [SERJANTOV, A.; DANEZIS, G.](https://doi.org/10.1007/3-540-36467-6_4) Towards an information theoretic metric for anonymity. In: *Privacy Enhancing Technologies (PET 2002)*. Berlin: Springer, 2003. p. 41–53. (Lecture Notes in Computer Science, v. 2482).
 
-[15] [SERJANTOV, A.; DANEZIS, G.](https://doi.org/10.1007/3-540-36467-6_4) Towards an information theoretic metric for anonymity. In: *Privacy Enhancing Technologies (PET 2002)*. Berlin: Springer, 2003. p. 41–53. (Lecture Notes in Computer Science, v. 2482).
+[15] [SHERVASHIDZE, N.; SCHWEITZER, P.; VAN LEEUWEN, E. J.; MEHLHORN, K.; BORGWARDT, K. M.](https://www.jmlr.org/papers/v12/shervashidze11a.html) Weisfeiler-Lehman graph kernels. *Journal of Machine Learning Research*, v. 12, p. 2539–2561, 2011.
 
-[16] [SHERVASHIDZE, N.; SCHWEITZER, P.; VAN LEEUWEN, E. J.; MEHLHORN, K.; BORGWARDT, K. M.](https://www.jmlr.org/papers/v12/shervashidze11a.html) Weisfeiler-Lehman graph kernels. *Journal of Machine Learning Research*, v. 12, p. 2539–2561, 2011.
+[16] [SWEENEY, L.](https://doi.org/10.1142/S0218488502001648) k-anonymity: A model for protecting privacy. *International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems*, v. 10, n. 5, p. 557–570, 2002.
 
-[17] [SWEENEY, L.](https://doi.org/10.1142/S0218488502001648) k-anonymity: A model for protecting privacy. *International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems*, v. 10, n. 5, p. 557–570, 2002.
+[17] [WANG, H.; YANG, W.; MAN, D.; WANG, W.; LV, J.](https://doi.org/10.1109/TDSC.2023.3242009) Anchor link prediction for privacy leakage via de-anonymization in multiple social networks. *IEEE Transactions on Dependable and Secure Computing*, v. 20, n. 6, p. 5197–5213, 2023.
 
-[18] [WANG, H.; YANG, W.; MAN, D.; WANG, W.; LV, J.](https://doi.org/10.1109/TDSC.2023.3242009) Anchor link prediction for privacy leakage via de-anonymization in multiple social networks. *IEEE Transactions on Dependable and Secure Computing*, v. 20, n. 6, p. 5197–5213, 2023.
+[18] [WÖRLEIN, M. et al.](https://doi.org/10.1007/11564126_39) A quantitative comparison of the subgraph miners MoFa, gSpan, FFSM, and Gaston. In: *Knowledge Discovery in Databases: PKDD 2005*. Berlin: Springer, 2005. p. 392–403. (Lecture Notes in Computer Science, v. 3721).
 
-[19] [WÖRLEIN, M. et al.](https://doi.org/10.1007/11564126_39) A quantitative comparison of the subgraph miners MoFa, gSpan, FFSM, and Gaston. In: *Knowledge Discovery in Databases: PKDD 2005*. Berlin: Springer, 2005. p. 392–403. (Lecture Notes in Computer Science, v. 3721).
+[19] [YUAN, Q.; ZHANG, Z.; DU, L.; CHEN, M.; CHENG, P.; SUN, M.](https://www.usenix.org/conference/usenixsecurity23/presentation/yuan-quan) PrivGraph: Differentially private graph data publication by exploiting community information. In: *Proceedings of the 32nd USENIX Security Symposium (USENIX Security 2023)*. [S. l.]: USENIX Association, 2023. p. 3241–3258.
 
-[20] [YUAN, Q.; ZHANG, Z.; DU, L.; CHEN, M.; CHENG, P.; SUN, M.](https://www.usenix.org/conference/usenixsecurity23/presentation/yuan-quan) PrivGraph: Differentially private graph data publication by exploiting community information. In: *Proceedings of the 32nd USENIX Security Symposium (USENIX Security 2023)*. [S. l.]: USENIX Association, 2023. p. 3241–3258.
-
-[21] [ZHOU, B.; PEI, J.](https://doi.org/10.1109/ICDE.2008.4497459) Preserving privacy in social networks against neighborhood attacks. In: *2008 IEEE 24th International Conference on Data Engineering (ICDE 2008)*. [S. l.]: IEEE, 2008. p. 506–515.
+[20] [ZHOU, B.; PEI, J.](https://doi.org/10.1109/ICDE.2008.4497459) Preserving privacy in social networks against neighborhood attacks. In: *2008 IEEE 24th International Conference on Data Engineering (ICDE 2008)*. [S. l.]: IEEE, 2008. p. 506–515.
 
 ---
 
