@@ -15,7 +15,10 @@
 > (dataset secundário Email-Enron) e entropia (métrica/ataque) — concluídos;
 > consolidação documental (S10) **concluída**, incluindo a produção acadêmica:
 > relatório técnico (#174) e artigo (#175) redigidos e revisados
-> (fase S10-W — ver §4). Os textos acadêmicos vivem em `academic/` (privado);
+> (fase S10-W — ver §4) — o **artigo foi aceito na KDMiLe 2026** (18/08/2026;
+> Accept 5 + 2× Weak accept 4; pareceres e checklist do camera-ready na issue
+> [#239](https://github.com/chrisjulio/moduloreidentificacao/issues/239)).
+> Os textos acadêmicos vivem em `academic/` (privado);
 > a rastreabilidade do processo de escrita é pública em `docs/`.
 > **Revisão pós-entrega (D1–D3, jun/2026):** a pedido dos avaliadores externos,
 > o trabalho foi reposicionado explicitamente como **baseline de avaliação de
@@ -27,7 +30,7 @@
 > Frentes não executadas (entropia não uniforme, otimização do subgrafo em escala,
 > Nettleton & Salas) permanecem registradas como **trabalho futuro**.
 > Repositório em condições de entrega acadêmica.
-> Última revisão: 26/06/2026.
+> Última revisão: 05/09/2026.
 
 ![CI](https://github.com/chrisjulio/moduloreidentificacao/actions/workflows/ci.yml/badge.svg)
 
@@ -206,12 +209,22 @@ Ver [`docs/reproducibility.md`](docs/reproducibility.md) §8.
 
 ## 4. Status do projeto
 
-**Atualizado em 25/06/2026.** Escopo Mínimo (S1–S5) concluído e escopo Desejável
+**Atualizado em 05/09/2026.** Escopo Mínimo (S1–S5) concluído e escopo Desejável
 integralmente concluído (dataset secundário Email-Enron + métrica/ataque por entropia).
 A consolidação documental (S10) está **concluída**, incluindo a redação e revisão
 do relatório técnico (#174) e do artigo (#175) — ver o bloco **S10** abaixo.
 Após S10: resultados complementares do d-sweep Enron (issues #214/#215) e reexecução
 do baseline Facebook com pymetis (issue #211) — ver blocos abaixo.
+
+**Aceite na KDMiLe 2026 (18/08/2026).** O artigo produzido na fase S10-W
+(#175) foi aceito na KDMiLe 2026 com recomendações **Accept (5) + 2× Weak
+accept (4)**. Pareceres verbatim, quadro de notas por critério e checklist do
+camera-ready registrados na issue
+[#239](https://github.com/chrisjulio/moduloreidentificacao/issues/239);
+registro da deliberação em `docs/progress.md` (PR #240). Ponto fraco
+convergente dos pareceres — Originality — alinhado ao reposicionamento D1
+(baseline de avaliação de risco, não contribuição original). A edição do
+camera-ready aguarda deliberação do autor com os orientadores.
 
 | Fase | Período planejado | Status |
 |---|---|---|
@@ -481,6 +494,29 @@ KL. Decisão registrada como D-19 em [`docs/decision_log.md`](docs/decision_log.
   de dados congelados; tipografia 16 pt, linhas ~1,2 pt, export PDF vetorial.
   Opt-in `--bw` para preto-e-branco. Saída em `docs/assets/eng-*.{pdf,png}`.
 
+**Scripts de replicação end-to-end (issue #184)**
+- `scripts/replication/` — invólucros finos de linha de comando (Linux/macOS
+  em `.sh`, Windows em `.ps1`) sobre um único driver Python
+  ([`replicate.py`](scripts/replication/replicate.py)) que chama os pontos de
+  entrada já existentes (`experiments.run`, `src.loaders.download`,
+  `src.visualization.*`). Reproduz o pipeline canônico do §3 sem
+  reimplementar lógica científica; wrappers Bash validados em Linux (Python 3.12),
+  wrappers PowerShell por espelhamento (validação em Windows pendente).
+  Etapas: `prepare_data` → `run_experiment` → `generate_results` (mais
+  `check_environment`).
+- [`scripts/replication/README.md`](scripts/replication/README.md) — roteiro de
+  replicação via terminal, independente de IDE.
+
+**Regras de projeto e histórico arquivado (`docs/`)**
+- [`docs/regras_anonimizacao.md`](docs/regras_anonimizacao.md) — regras de
+  anonimização (validação obrigatória de k-anonimato; escopo `src/anonymization/`).
+- [`docs/regras_experimentos.md`](docs/regras_experimentos.md) — regras de
+  experimentos e outputs (outputs regenerados de logs; escopo `experiments/`).
+- [`docs/regras_sementes.md`](docs/regras_sementes.md) — regras de sementes
+  aleatórias (sementes do YAML, nunca hardcoded; escopo `src/`, `experiments/`).
+- [`docs/progress_archive.md`](docs/progress_archive.md) — histórico arquivado
+  de sessões (migrado do `progress.md` na repaginação de 2026-06-27).
+
 ---
 
 ## 5. Resultados
@@ -699,7 +735,8 @@ consolidado em [`docs/entregaveis.md`](docs/entregaveis.md).
 - **Produção acadêmica (✅ concluída).** Relatório técnico
   ([#174](https://github.com/chrisjulio/moduloreidentificacao/issues/174)) e
   artigo ([#175](https://github.com/chrisjulio/moduloreidentificacao/issues/175))
-  redigidos e revisados na fase S10-W (ver §4). Textos em `academic/`
+  redigidos e revisados na fase S10-W (ver §4); o **artigo foi aceito na KDMiLe
+  2026** (18/08/2026 — ver §4). Textos em `academic/`
   (privados); processo de produção rastreável publicamente em `docs/`.
 
 O Mínimo é entregável defensável em si; o Desejável agrega validade externa e uma
@@ -721,7 +758,7 @@ documentos de circulação restrita.
   /loaders/                  # carregadores Facebook Ego-Nets e Email-Enron + scripts de download
   /visualization/            # gráfico privacy-vs-utility, tabelas CSV e comparativo FB × Enron
 /experiments/
-  /configs/                  # arquivos de configuração (YAML); inclui baseline, full, d-sweep, diagnóstico k=20, k-sweep, validação, Enron secundário, Enron d-sweep e baseline Facebook pymetis
+  /configs/                  # arquivos de configuração (YAML): baseline, baseline pymetis, full, d-sweep Facebook, d-sweep Enron (+ probe), diagnóstico k=20, k-sweep (k2/k10/k20), validação, Enron secundário
   /logs/                     # logs estruturados JSONL das execuções (não versionados)
   run.py                     # runner orquestrador CLI
   run_k_sweep.py             # k-sweep k ∈ {2,5,10,20} (issue #17)
@@ -733,8 +770,17 @@ documentos de circulação restrita.
   /tables/                   # tabelas em CSV (não versionadas; regeneráveis)
   /plots/                    # gráficos em PDF/PNG (não versionados; regeneráveis)
 /tests/                      # suíte de testes (espelha a estrutura de src/)
-/scripts/                    # utilitários: setup de ambiente (Conda/Windows, VS Code), medição de ego-nets e figuras do artigo
+/scripts/                    # utilitários: setup de ambiente (Conda/Windows, VS Code), medição de ego-nets, figuras do artigo e replicação end-to-end
   article_figures.py         # regenera figuras do artigo (KDMiLe) com tipografia dedicada; opt-in --bw
+  measure_egonets.py         # mede todas as ego-redes Facebook e seleciona a mediana (pré-processamento)
+  setup-dev.ps1              # setup de ambiente de desenvolvimento (Windows/PowerShell)
+  setup_conda_windows.ps1   # ambiente Conda no Windows (caminho alternativo com METIS)
+  /replication/              # invólucros de linha de comando para replicação end-to-end (issue #184)
+    replicate.py             # driver único que chama os pontos de entrada existentes
+    prepare_data.{sh,ps1}    # wrapper: download do dataset
+    run_experiment.{sh,ps1}  # wrapper: execução do experimento
+    generate_results.{sh,ps1} # wrapper: geração de gráficos e tabelas
+    check_environment.{sh,ps1} # wrapper: verificação do ambiente
 /bugs/                       # registro acumulativo de bugs (execução + explicação + decisão)
 /academic/                   # documentos acadêmicos (relatório técnico, artigo) — conteúdo NÃO versionado; só o README.md da pasta é público (ver academic/README.md)
 /references/                 # bibliografia CITADA (§12 + refs de método); fecha citação↔lista; PDFs não versionados; catálogo público em references/README.md
@@ -765,6 +811,10 @@ documentos de circulação restrita.
   reproducibility.md         # guia de reprodução end-to-end
   preprocessing_decision.md  # decisões de pré-processamento dos datasets
   entregaveis.md             # entregáveis consolidados por nível
+  regras_anonimizacao.md     # regras de projeto — anonimização (validação de k-anonimato)
+  regras_experimentos.md    # regras de projeto — experimentos e outputs (outputs vêm de logs)
+  regras_sementes.md        # regras de projeto — sementes aleatórias (sementes do YAML)
+  progress_archive.md        # histórico arquivado de sessões (migrado do progress.md na repaginação de 2026-06-27)
   assets/                    # snapshots versionados: comparison_fb_enron.{png,pdf,csv}; enron_dsweep_{series,facets}.{pdf,png}; eng-*.{pdf,png}
   img/                       # figuras versionadas (fluxogramas de reprodutibilidade)
 README.md                    # este arquivo — visão operacional canônica
@@ -777,9 +827,11 @@ requirements-dev.txt         # dependências de desenvolvimento (lint, testes)
 config_example.yml           # modelo de configuração de experimento
 environment.yml              # ambiente Conda (caminho alternativo no Windows, com METIS)
 .pre-commit-config.yaml      # hooks de pre-commit (ruff)
+.gitattributes               # atributos do Git (normalização de fim de linha)
 LICENSE                      # licença do repositório (MIT)
 CITATION.cff                 # metadados de citação (widget "Cite this repository"; concept DOI Zenodo pendente)
 .zenodo.json                 # metadados do depósito Zenodo (autor, título, licença, keywords)
+issues.json                  # snapshot dos issues do repositório (exportado para consulta offline; não editável manualmente)
 ```
 
 > **Duas prateleiras bibliográficas (papéis distintos).** `references/` guarda o
